@@ -4,7 +4,7 @@
 
 Software Engineering student at Korea Aerospace University, interested in backend engineering, embedded systems, cloud infrastructure, and applied AI.
 
-[한국어 포트폴리오](https://niicka.github.io/profile/ko.html) · [English Portfolio](https://niicka.github.io/profile/) · [Notion Portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df) · [Tistory](https://niicka.tistory.com/) · [Instagram](https://www.instagram.com/gray.2z/)
+[한국어 포트폴리오](https://niicka.github.io/profile/ko.html) · [English Portfolio](https://niicka.github.io/profile/) · [Notion Portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df) · [Tistory](https://niicka.tistory.com/) · [Instagram](https://www.instagram.com/gray.2z/) · [LinkedIn](https://www.linkedin.com/in/na-gyeong-lee-164981457/)
 
 ## Focus & Tech Stack
 
