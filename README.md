@@ -1,57 +1,36 @@
-<div align="left">
+# Hi, I'm Na Gyeong Lee (Nika)
 
-<h2>Backend Developer | Niicka</h2>
-<p><b>이것저것 열심히 하고 있습니다. 잘 부탁드립니다!</b></p>
+한국항공대학교 소프트웨어학과에서 백엔드 개발, 임베디드 시스템, 클라우드 인프라를 공부하고 있습니다. AI 모델을 실제 서비스에 연동하고 운영하는 경험에도 관심이 있습니다.
 
-<h2>🛠️ Tech Stacks</h2>
+Software Engineering student at Korea Aerospace University interested in backend engineering, embedded systems, cloud infrastructure, and AI service integration.
 
-<p>
-<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=Amazon%20S3&logoColor=white">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white">
-<img src="https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white">
-</p>
+## Interests
+- **Backend** — NestJS, Spring Boot, REST APIs, authentication, PostgreSQL
+- **Embedded Systems** — STM32F411, C, ARM Cortex-M, firmware fundamentals
+- **Cloud / Infrastructure** — AWS, Docker, VPC, CI/CD and cost-aware deployment
+- **Applied AI** — Model integration, OCR, inference serving and AI-powered products
 
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white">
-<img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=Github&logoColor=white">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">
-</p>
+## Selected work
 
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=Prisma&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white">
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=Spring%20Boot&logoColor=white">
-</p>
+| Project | Contribution |
+|---|---|
+| [Dundeuni](https://github.com/Dundeuni/Dundeuni-BE) | PM / Design / Backend / Infra — AI digital safety service, authentication, model integration, AWS deployment |
+| [HomeFit](https://github.com/umc-homefit/backend) | Backend — housing eligibility analysis |
+| [SYM:心터](https://github.com/Organization-Symteo/Symteo-BE) | Backend — AI mental care |
+| [LOOPy](https://github.com/Organization-LOOPy/LOOPy-BE) | Backend — café loyalty platform |
+| [LogTalk](https://github.com/hotchillbread/logtalk) | Android / backend / design |
+| [STM32F411 course](https://github.com/cheolgi/stm32f411_course) | Embedded education content planning and production |
 
-<h2>🧑‍💻 Contact me</h2>
+## Experience & certifications
+- UMC 10th–11th KAU Campus President and Branch Leader
+- UMC 10th Node.js Part Leader
+- Kotlin OOP Teaching Assistant
+- ADsP · SQLD · TOPCIT Level 3
 
-<p>
-<a href="https://www.notion.so/2035ad45d9be800885b4d330264995df">
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white">
-</a>
+## Connect
 
-<a href="https://niicka.tistory.com/">
-<img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=Tistory&logoColor=white">
-</a>
-
-<a href="https://www.instagram.com/gray.2z/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white">
-</a>
-
-<a href="mailto:lng1101603@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white">
-</a>
-</p>
-
-<h2>🏅 Stats</h2>
-
-<p>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=niicka&show_icons=true&theme=default" height="165">
-</p>
-
-</div>
+- [English portfolio](https://niicka.github.io/profile/) · [한국어 포트폴리오](https://niicka.github.io/profile/ko.html)
+- [Notion portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df)
+- [Tistory](https://niicka.tistory.com/)
+- [Instagram](https://www.instagram.com/gray.2z/)
+- [Email](mailto:lng1101603@gmail.com)
