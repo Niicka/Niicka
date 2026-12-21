@@ -21,12 +21,12 @@ Software Engineering student at Korea Aerospace University, interested in backen
 
 | Project | Role & contribution |
 |---|---|
-| [Dundeuni](https://github.com/Dundeuni/Dundeuni-BE) · 2026 | **Team Lead / PM / Design / Backend / Infra** — AI digital safety service; authentication and refresh-token sessions, migration from Railway to AWS, AI model integration and inference serving |
-| [HomeFit](https://github.com/umc-homefit/backend) · 2026 | **Backend** — youth housing eligibility and financial assessment APIs, historical snapshots, edge-case testing |
+| [Dundeuni](https://github.com/Dundeuni/Dundeuni-BE) · 2026 | **Team Lead / PM / Design / Backend / Infra** — AI digital safety; led a **6-person team**, ~140 survey responses + 6 interviews; authentication PR **96 tests passed**; Railway → AWS migration and AI model serving |
+| [HomeFit](https://github.com/umc-homefit/backend) · 2026 | **Backend** — youth housing eligibility and financial assessment — **5 APIs implemented, 16 unit tests passed**; historical snapshots and edge-case testing |
 | [IdolLog](https://github.com/idolog-project/backend) · 2026 | **Backend** — personalized travel recommendations based on idol music-video filming locations |
 | [SYM:心터](https://github.com/Organization-Symteo/Symteo-BE) · 2025–26 | **Backend** — AI mental health service; MY 심터 domain, personalized settings and history APIs |
 | [LogTalk](https://github.com/hotchillbread/logtalk) · 2025 | **Design / Android / Backend** — AI-based counseling and conversation records |
-| [LOOPy](https://github.com/Organization-LOOPy/LOOPy-BE) · 2025 | **Backend** — café loyalty platform; review, coupon and notification APIs, S3 image handling |
+| [LOOPy](https://github.com/Organization-LOOPy/LOOPy-BE) · 2025 | **Backend** — café loyalty platform — **3 domains** (review, coupon, notification) within a team developing ~84 total APIs; S3 image handling |
 | MoneySenny · 2025 | **PM / Design** — personalized savings coaching service; Adventure Design 2nd Place |
 
 Project details and additional work are available in my [portfolio](https://niicka.github.io/profile/ko.html#work).
@@ -34,9 +34,9 @@ Project details and additional work are available in my [portfolio](https://niic
 ## Experience
 
 - **Current:** [STM32F411 embedded education content](https://github.com/cheolgi/stm32f411_course) — studying, planning and recording hands-on instructional videos
-- **2026:** Former UMC 10th–11th Korea Aerospace University chapter president and branch leader — team coordination, study sessions, events and project support
+- **2026:** Former UMC Korea Aerospace University chapter president and branch leader — **2 consecutive cohorts (10th–11th)**; team coordination, study sessions, events and project support
 - **2026:** UMC 10th Node.js Part Leader · Kotlin OOP Teaching Assistant
-- **2025:** UMC 8th Node.js / 9th Spring Boot programs
+- **2025:** UMC 8th Node.js / 9th Spring Boot programs; **4 cohorts overall (8th–11th)**
 - **2024–2025:** Seojeong High School Pygame workshops
 
 ## Awards & Certifications
