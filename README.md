@@ -1,36 +1,52 @@
-# Hi, I'm Na Gyeong Lee (Niicka)
+# Hi, I'm Na Gyeong Lee (Niicka) 👋
 
-한국항공대학교 소프트웨어학과에서 백엔드 개발, 임베디드 시스템, 클라우드 인프라를 공부하고 있습니다. AI 모델을 실제 서비스에 연동하고 운영하는 경험에도 관심이 있습니다.
+한국항공대학교 소프트웨어학과 재학 중이며, **백엔드 개발 · 임베디드 시스템 · 클라우드/인프라**에 관심이 있습니다. AI 모델을 실제 서비스에 연동하고 배포하는 경험을 쌓아가고 있습니다.
 
-Software Engineering student at Korea Aerospace University interested in backend engineering, embedded systems, cloud infrastructure, and AI service integration.
+Software Engineering student at Korea Aerospace University, interested in backend engineering, embedded systems, cloud infrastructure, and applied AI.
 
-## Interests
-- **Backend** — NestJS, Spring Boot, REST APIs, authentication, PostgreSQL
-- **Embedded Systems** — STM32F411, C, ARM Cortex-M, firmware fundamentals
-- **Cloud / Infrastructure** — AWS, Docker, VPC, CI/CD and cost-aware deployment
-- **Applied AI** — Model integration, OCR, inference serving and AI-powered products
+[한국어 포트폴리오](https://niicka.github.io/profile/ko.html) · [English Portfolio](https://niicka.github.io/profile/) · [Notion Portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df) · [Tistory](https://niicka.tistory.com/) · [Instagram](https://www.instagram.com/gray.2z/)
 
-## Selected work
+## Focus & Tech Stack
 
-| Project | Contribution |
+| Area | Technologies |
 |---|---|
-| [Dundeuni](https://github.com/Dundeuni/Dundeuni-BE) | PM / Design / Backend / Infra — AI digital safety service, authentication, model integration, AWS deployment |
-| [HomeFit](https://github.com/umc-homefit/backend) | Backend — housing eligibility analysis |
-| [SYM:心터](https://github.com/Organization-Symteo/Symteo-BE) | Backend — AI mental care |
-| [LOOPy](https://github.com/Organization-LOOPy/LOOPy-BE) | Backend — café loyalty platform |
-| [LogTalk](https://github.com/hotchillbread/logtalk) | Android / backend / design |
-| [STM32F411 course](https://github.com/cheolgi/stm32f411_course) | Embedded education content planning and production |
+| Backend | NestJS · Node.js · Express · Spring Boot · REST API · JWT |
+| Embedded | C · STM32F411 · ARM Cortex-M · GPIO · RCC |
+| Cloud / Infrastructure | AWS (EC2, VPC, CloudFront, S3) · Ubuntu · Docker · GitHub Actions |
+| AI & Data | Gemini API · A.X · PyTorch · Whisper API |
+| Languages & Database | TypeScript · JavaScript · Java · Python · Kotlin · PostgreSQL · MySQL · Prisma · JPA |
+| Mobile & Collaboration | Android · Jetpack Compose · Room · Git · Figma |
 
-## Experience & certifications
-- UMC 10th–11th KAU Campus President and Branch Leader
-- UMC 10th Node.js Part Leader
-- Kotlin OOP Teaching Assistant
-- ADsP · SQLD · TOPCIT Level 3
+## Selected Projects
 
-## Connect
+| Project | Role & contribution |
+|---|---|
+| [Dundeuni](https://github.com/Dundeuni/Dundeuni-BE) · 2026 | **Team Lead / PM / Design / Backend / Infra** — AI digital safety service; authentication and refresh-token sessions, migration from Railway to AWS, AI model integration and inference serving |
+| [HomeFit](https://github.com/umc-homefit/backend) · 2026 | **Backend** — youth housing eligibility and financial assessment APIs, historical snapshots, edge-case testing |
+| [IdolLog](https://github.com/idolog-project/backend) · 2026 | **Backend** — personalized travel recommendations based on idol music-video filming locations |
+| [SYM:心터](https://github.com/Organization-Symteo/Symteo-BE) · 2025–26 | **Backend** — AI mental health service; MY 심터 domain, personalized settings and history APIs |
+| [LogTalk](https://github.com/hotchillbread/logtalk) · 2025 | **Design / Android / Backend** — AI-based counseling and conversation records |
+| [LOOPy](https://github.com/Organization-LOOPy/LOOPy-BE) · 2025 | **Backend** — café loyalty platform; review, coupon and notification APIs, S3 image handling |
+| MoneySenny · 2025 | **PM / Design** — personalized savings coaching service; Adventure Design 2nd Place |
 
-- [English portfolio](https://niicka.github.io/profile/) · [한국어 포트폴리오](https://niicka.github.io/profile/ko.html)
-- [Notion portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df)
-- [Tistory](https://niicka.tistory.com/)
-- [Instagram](https://www.instagram.com/gray.2z/)
-- [Email](mailto:lng1101603@gmail.com)
+Project details and additional work are available in my [portfolio](https://niicka.github.io/profile/ko.html#work).
+
+## Experience
+
+- **Current:** [STM32F411 embedded education content](https://github.com/cheolgi/stm32f411_course) — studying, planning and recording hands-on instructional videos
+- **2026:** Former UMC 10th–11th Korea Aerospace University chapter president and branch leader — team coordination, study sessions, events and project support
+- **2026:** UMC 10th Node.js Part Leader · Kotlin OOP Teaching Assistant
+- **2025:** UMC 8th Node.js / 9th Spring Boot programs
+- **2024–2025:** Seojeong High School Pygame workshops
+
+## Awards & Certifications
+
+- **2026 KAUPC Algorithm Programming Contest** — Encouragement Award (장려상)
+- **2025 Adventure Design** — 2nd Place (MoneySenny)
+- **2024 ICT Startup Competition** — Top Excellence Award (최우수상, Connect-Club)
+
+**Certifications:** ADsP · SQLD · TOPCIT Level 3
+
+## Contact
+
+[Email](mailto:lng1101603@gmail.com)
