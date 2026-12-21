@@ -49,4 +49,4 @@ Project details and additional work are available in my [portfolio](https://niic
 
 ## Contact
 
-[Email](mailto:lng1101603@gmail.com)
+[Email](mailto:lnk1101603@kau.kr)
