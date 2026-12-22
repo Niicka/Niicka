@@ -4,6 +4,8 @@
 
 Software Engineering student at Korea Aerospace University, interested in backend engineering, embedded systems, cloud infrastructure, and applied AI.
 
+I turn curiosity into working systems, take ownership of problems, and value clear communication and follow-through. Leading teams and teaching programming and mathematics have shaped how I collaborate and solve problems.
+
 [한국어 포트폴리오](https://niicka.github.io/profile/ko.html) · [English Portfolio](https://niicka.github.io/profile/) · [Notion Portfolio](https://indecisive-perch-f07.notion.site/2035ad45d9be800885b4d330264995df) · [Tistory](https://niicka.tistory.com/) · [Instagram](https://www.instagram.com/gray.2z/) · [LinkedIn](https://www.linkedin.com/in/na-gyeong-lee-164981457/)
 
 ## Focus & Tech Stack
@@ -37,7 +39,7 @@ Project details and additional work are available in my [portfolio](https://niic
 - **2026:** Former UMC Korea Aerospace University chapter president and branch leader — **2 consecutive cohorts (10th–11th)** · ~20 KAU participants and 4 campus organizers per cohort · ~12 branch project teams per cohort · organized a ~110-person PM Day and Sprint Review Day
 - **2026:** UMC 10th Node.js Part Leader · Kotlin OOP Teaching Assistant (**~30 students**, Spring 2026)
 - **2025:** UMC 8th Node.js / 9th Spring Boot programs; **4 cohorts overall (8th–11th)**
-- **2024–2025:** Seojeong High School Pygame workshops for grades 10–11 (2024 & 2025)
+- **2024–2025:** Seojeong High School Pygame workshops for grades 10–11 (2024 & 2025) — approximately **20 students per year**, two months each year; four-session curriculum, game projects and presentation feedback
 
 ## Awards & Certifications
 
