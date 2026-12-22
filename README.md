@@ -1,8 +1,8 @@
 # Hi, I'm Na Gyeong Lee (Niicka) 👋
 
-한국항공대학교 소프트웨어학과 재학 중이며, **백엔드 개발 · 임베디드 시스템 · 클라우드/인프라**에 관심이 있습니다. AI 모델을 실제 서비스에 연동하고 배포하는 경험을 쌓아가고 있습니다.
+한국항공대학교 소프트웨어학과 재학 중입니다. 소프트웨어가 구현되고 실행되는 환경에 관심이 있으며, 백엔드 개발과 클라우드 인프라 구축 경험을 바탕으로 STM32F411 교육 콘텐츠를 제작하며 임베디드 시스템까지 기술적 이해를 넓혀가고 있습니다. AI 모델의 서비스 연동 및 배포도 경험했습니다.
 
-Software Engineering student at Korea Aerospace University, interested in backend engineering, embedded systems, cloud infrastructure, and applied AI.
+Software Engineering student at Korea Aerospace University, interested in how software is built, deployed, and runs on real systems. My experience includes backend development and cloud infrastructure, and I am expanding my understanding of embedded systems through STM32F411 course development.
 
 I turn curiosity into working systems, take ownership of problems, and value clear communication and follow-through. Leading teams and teaching programming and mathematics have shaped how I collaborate and solve problems.
 
@@ -12,8 +12,8 @@ I turn curiosity into working systems, take ownership of problems, and value cle
 
 | Area | Technologies |
 |---|---|
+| Embedded Systems (learning & course development) | C · STM32F411 · ARM Cortex-M · GPIO · RCC |
 | Backend | NestJS · Node.js · Express · Spring Boot · REST API · JWT |
-| Embedded | C · STM32F411 · ARM Cortex-M · GPIO · RCC |
 | Cloud / Infrastructure | AWS (EC2, VPC, CloudFront, S3) · Ubuntu · Docker · GitHub Actions |
 | AI & Data | Gemini API · A.X · PyTorch · Whisper API |
 | Languages & Database | TypeScript · JavaScript · Java · Python · Kotlin · PostgreSQL · MySQL · Prisma · JPA |
