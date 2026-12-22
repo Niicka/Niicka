@@ -38,8 +38,11 @@ Project details and additional work are available in my [portfolio](https://niic
 - **Current:** [STM32F411 embedded education content](https://github.com/cheolgi/stm32f411_course) — professor-invited collaboration; **8+ planned chapters**, foundational content and Chapter 1 recorded; remaining lessons in production
 - **2026:** Former UMC Korea Aerospace University chapter president and branch leader — **2 consecutive cohorts (10th–11th)** · ~20 KAU participants and 4 campus organizers per cohort · ~12 branch project teams per cohort · organized a ~110-person PM Day and Sprint Review Day
 - **2026:** UMC 10th Node.js Part Leader · Kotlin OOP Teaching Assistant (**~30 students**, Spring 2026)
-- **2025:** UMC 8th Node.js / 9th Spring Boot programs; **4 cohorts overall (8th–11th)**
+- **2025–2026:** UMC 8th Node.js / 9th Spring Boot student developer — LOOPy and SYM:心터; **4 cohorts overall (8th–11th)**
+- **2024:** LIKELION University 12th — ideathon PM, hackathon UI/UX and front-end development; completed the cohort.
 - **2024–2025:** Seojeong High School Pygame workshops for grades 10–11 (2024 & 2025) — approximately **20 students per year**, two months each year; four-session curriculum, game projects and presentation feedback
+
+**Other campus activities:** Software Department Student Council (OS · Node · Log, 2024–2026), KOALA 18th Python algorithm study (2025), 코테하자 coding interview and data structures study (2026).
 
 ## Awards & Certifications
 
